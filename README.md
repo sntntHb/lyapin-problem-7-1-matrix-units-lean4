@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only%20(zero%20external)-brightgreen)](#verification)
+[![unsolved-science PR #4915](https://img.shields.io/badge/unsolved--science-PR%20%234915-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4915)
 
 A complete, standalone Lean 4 (`v4.36.0`, `Init`-only) resolution of **Problem 7.1(2)** (E. S. Lyapin) from *The Lyapin's notebook: a collection of unsolved problems in Semigroup Theory* (edited by S. Bershadsky, S. Kublanovsky, G. Mashevitzky, `arXiv:2604.04763`, April 2026):
 

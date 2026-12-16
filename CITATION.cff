@@ -7,4 +7,9 @@ authors:
 repository-code: "https://github.com/sntntHb/lyapin-problem-7-1-matrix-units-lean4"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25264844"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25264844"
+    description: "Zenodo archived release"
 date-released: "2026-12-16"
